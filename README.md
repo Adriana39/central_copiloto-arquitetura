@@ -41,11 +41,22 @@ O sistema foi projetado em arquitetura modular e containerizada, garantindo faci
 ```
 
 #Demostração
-<img width="2880" height="1800" alt="05-dashboard" src="https://github.com/user-attachments/assets/dbc42787-6076-48b3-bf2d-8f1768877420" />
-<img width="2880" height="1800" alt="04-prospeccao" src="https://github.com/user-attachments/assets/fc4424a9-1273-4ea9-818f-88653b619c9a" />
-<img width="2880" height="1800" alt="03-vendas" src="https://github.com/user-attachments/assets/443c727e-5779-476c-ab8b-0e155109d1a2" />
-<img width="2880" height="1800" alt="02-atendimento" src="https://github.com/user-attachments/assets/a2556e6a-a0c1-44c2-978b-ccd83afedd92" />
-<img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/b606cedf-59da-4c53-8e4b-7706f397e2fc" />
-<img width="2880" height="1800" alt="07-atendimento-claro" src="https://github.com/user-attachments/assets/0234f5cb-d2b8-4a42-be71-445acde91cfe" />
-<img width="2880" height="1800" alt="06-dashboard-claro" src="https://github.com/user-attachments/assets/0220f1fa-e4be-4852-be72-5924f478737e" />
+### Tela Inicial
+<img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/dfdd75bb-dc98-4379-bda1-7a86e1fd6298" />
+
+### Atendimento & Triagem
+<img width="2880" height="1800" alt="02-atendimento" src="https://github.com/user-attachments/assets/f4051b90-7aee-4fdb-9bc3-4378f9463bfb" />
+### Vendas
+<img width="2880" height="1800" alt="03-vendas" src="https://github.com/user-attachments/assets/5f0d5ff0-84e5-4092-85b9-7136d72a9338" />
+
+### Prospecção
+<img width="2880" height="1800" alt="04-prospeccao" src="https://github.com/user-attachments/assets/d275f171-35cf-49be-a6af-6024e4287083" />
+
+### Dashboard
+<img width="2880" height="1800" alt="05-dashboard" src="https://github.com/user-attachments/assets/cd887e33-a37f-449a-ae40-312487b843c3" />
+
+### Opção Painel Claro
+<img width="2880" height="1800" alt="07-atendimento-claro" src="https://github.com/user-attachments/assets/30f5c376-ee05-43f9-8cb9-acd04ea44957" />
+<img width="2880" height="1800" alt="06-dashboard-claro" src="https://github.com/user-attachments/assets/c80d7554-57eb-40e7-9eb8-a5c71ff85477" />
+
 
