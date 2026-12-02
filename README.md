@@ -36,11 +36,11 @@ O sistema foi projetado em arquitetura modular e containerizada, garantindo faci
          ▼
 [ Painel Web / PWA (Gestão, Métricas & Acompanhamento) ]
 
+<img width="2880" height="1800" alt="05-dashboard" src="https://github.com/user-attachments/assets/dbc42787-6076-48b3-bf2d-8f1768877420" />
+<img width="2880" height="1800" alt="04-prospeccao" src="https://github.com/user-attachments/assets/fc4424a9-1273-4ea9-818f-88653b619c9a" />
+<img width="2880" height="1800" alt="03-vendas" src="https://github.com/user-attachments/assets/443c727e-5779-476c-ab8b-0e155109d1a2" />
+<img width="2880" height="1800" alt="02-atendimento" src="https://github.com/user-attachments/assets/a2556e6a-a0c1-44c2-978b-ccd83afedd92" />
+<img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/b606cedf-59da-4c53-8e4b-7706f397e2fc" />
+<img width="2880" height="1800" alt="07-atendimento-claro" src="https://github.com/user-attachments/assets/0234f5cb-d2b8-4a42-be71-445acde91cfe" />
+<img width="2880" height="1800" alt="06-dashboard-claro" src="https://github.com/user-attachments/assets/0220f1fa-e4be-4852-be72-5924f478737e" />
 
-<img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/2e55367f-22f8-47f6-aaac-d1de2c025a9b" />
-<img width="2880" height="1800" alt="07-atendimento-claro" src="https://github.com/user-attachments/assets/b4ebcbe0-c959-494c-b399-683597b17cb5" />
-<img width="2880" height="1800" alt="06-dashboard-claro" src="https://github.com/user-attachments/assets/645e5daa-a195-4036-9e37-6805475bdda6" />
-<img width="2880" height="1800" alt="05-dashboard" src="https://github.com/user-attachments/assets/f1fdb792-2d48-4569-9ccd-086dfe2f51a9" />
-<img width="2880" height="1800" alt="04-prospeccao" src="https://github.com/user-attachments/assets/ee5b2482-4fab-46e5-9ec3-60a38afc0a42" />
-<img width="2880" height="1800" alt="03-vendas" src="https://github.com/user-attachments/assets/d8881635-8461-4b5d-a452-16b6225f4abc" />
-<img width="2880" height="1800" alt="02-atendimento" src="https://github.com/user-attachments/assets/f78a4289-60c8-4b09-b04a-88c3b2953932" />
