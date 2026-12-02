@@ -40,7 +40,8 @@ O sistema foi projetado em arquitetura modular e containerizada, garantindo faci
 
 ```
 
-#Demostração
+## 📸 Demonstração
+
 ### Tela Inicial
 <img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/dfdd75bb-dc98-4379-bda1-7a86e1fd6298" />
 
