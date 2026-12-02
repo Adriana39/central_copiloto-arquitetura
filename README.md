@@ -3,6 +3,7 @@
 > Plataforma multi-tenant de atendimento inteligente, triagem comercial e acompanhamento de leads via WhatsApp, construída para pequenas e médias empresas com foco em agilidade operacional e visibilidade de funil.
 
 ---
+<img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/bbb655a8-973b-4425-ab33-95e63c28c5a6" />
 
 ## 🎯 Visão Geral do Projeto
 
