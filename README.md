@@ -1,9 +1,16 @@
+<img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/2e55367f-22f8-47f6-aaac-d1de2c025a9b" />
+<img width="2880" height="1800" alt="07-atendimento-claro" src="https://github.com/user-attachments/assets/b4ebcbe0-c959-494c-b399-683597b17cb5" />
+<img width="2880" height="1800" alt="06-dashboard-claro" src="https://github.com/user-attachments/assets/645e5daa-a195-4036-9e37-6805475bdda6" />
+<img width="2880" height="1800" alt="05-dashboard" src="https://github.com/user-attachments/assets/f1fdb792-2d48-4569-9ccd-086dfe2f51a9" />
+<img width="2880" height="1800" alt="04-prospeccao" src="https://github.com/user-attachments/assets/ee5b2482-4fab-46e5-9ec3-60a38afc0a42" />
+<img width="2880" height="1800" alt="03-vendas" src="https://github.com/user-attachments/assets/d8881635-8461-4b5d-a452-16b6225f4abc" />
+<img width="2880" height="1800" alt="02-atendimento" src="https://github.com/user-attachments/assets/f78a4289-60c8-4b09-b04a-88c3b2953932" />
 # INTEVORA — Central Copiloto de IA
 
 > Plataforma multi-tenant de atendimento inteligente, triagem comercial e acompanhamento de leads via WhatsApp, construída para pequenas e médias empresas com foco em agilidade operacional e visibilidade de funil.
 
 ---
-<img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/bbb655a8-973b-4425-ab33-95e63c28c5a6" />
+
 
 ## 🎯 Visão Geral do Projeto
 
