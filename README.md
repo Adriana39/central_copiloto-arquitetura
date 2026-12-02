@@ -1,5 +1,3 @@
-# central_copiloto-arquitetura
-Sistema WEB atendimento com IA
 # INTEVORA — Central Copiloto de IA
 
 > Plataforma multi-tenant de atendimento inteligente, triagem comercial e acompanhamento de leads via WhatsApp, construída para pequenas e médias empresas com foco em agilidade operacional e visibilidade de funil.
