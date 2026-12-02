@@ -36,6 +36,11 @@ O sistema foi projetado em arquitetura modular e containerizada, garantindo faci
          ▼
 [ Painel Web / PWA (Gestão, Métricas & Acompanhamento) ]
 
+
+
+```
+
+#Demostração
 <img width="2880" height="1800" alt="05-dashboard" src="https://github.com/user-attachments/assets/dbc42787-6076-48b3-bf2d-8f1768877420" />
 <img width="2880" height="1800" alt="04-prospeccao" src="https://github.com/user-attachments/assets/fc4424a9-1273-4ea9-818f-88653b619c9a" />
 <img width="2880" height="1800" alt="03-vendas" src="https://github.com/user-attachments/assets/443c727e-5779-476c-ab8b-0e155109d1a2" />
