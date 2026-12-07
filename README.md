@@ -1,4 +1,4 @@
-# INTEVORA — Central Copiloto de IA
+# INTEVORA — Central Copiloto
 
 > Plataforma multi-tenant de atendimento inteligente, triagem comercial e acompanhamento de leads via WhatsApp, construída para pequenas e médias empresas com foco em agilidade operacional e visibilidade de funil.
 
@@ -10,7 +10,7 @@
 
 Muitas operações comerciais e de serviços perdem oportunidades todos os dias por demora no primeiro contato, informações desencontradas no WhatsApp e falta de padrão na triagem inicial.
 
-A **Central Copiloto de IA** atua como uma camada inteligente entre o canal de atendimento (WhatsApp) e a equipe comercial.
+A **Central Copiloto** atua como uma camada inteligente entre o canal de atendimento (WhatsApp) e a equipe comercial.
 
 ### ✅ O que já funciona
 - **Recepção e triagem automatizada:** identifica a intenção do cliente, coleta os dados do pedido ou do agendamento e responde dúvidas frequentes.
@@ -21,12 +21,13 @@ A **Central Copiloto de IA** atua como uma camada inteligente entre o canal de a
 - **Prospecção ativa B2B:** diagnóstico da empresa a partir de dados públicos e roteiro de abordagem para revisar e enviar.
 - **Dashboard:** funil de vendas, taxa de conversão e indicadores do atendimento da IA.
 - **Áudio recebido:** o cliente manda áudio e o sistema o transcreve para a IA e para a equipe.
+- **Resposta por áudio no painel:** o vendedor grava, ouve e envia mensagem de voz sem sair do painel; chega no WhatsApp como mensagem de voz.
+- **Acompanhamento em cascata:** retomada de quem parou de responder, lembretes depois do orçamento, fila "Aguardando" por temperatura e reativação de leads parados (veja a seção abaixo).
 - **Envio de arquivos:** a equipe anexa PDF de orçamento, fotos e planilhas na conversa.
 - **Multi-tenant:** cada cliente tem painel e banco próprios, de forma independente.
 - **Tema claro e escuro.**
 
 ### 🛠️ Em desenvolvimento
-- **Resposta por áudio no painel:** o vendedor grava e envia mensagem de voz sem sair do painel. A entrega pelo WhatsApp já foi validada em teste; falta a interface de gravação.
 - **Painel como PWA:** instalável e com melhor uso no celular.
 
 ---
@@ -64,28 +65,77 @@ Node.js · Express 5 · Socket.io · SQLite · PostgreSQL · React · Vite · Ta
 
 ---
 
+## 🔄 Pipeline do funil
+
+Cada conversa do WhatsApp vira um lead e anda por estas etapas. A IA conduz o primeiro atendimento; a partir do lead qualificado, quem responde é o vendedor, com o Copiloto sugerindo as respostas.
+
+```mermaid
+flowchart TD
+    W([Mensagem no WhatsApp]) --> T["<b>Triagem</b><br/>IA responde, tira dúvidas<br/>e coleta os dados"]
+    T -->|lead qualificado| V["<b>Vendas</b><br/>vendedor atende<br/>com o Copiloto"]
+    T -->|sem perfil ou<br/>fora do momento| N["<b>Nutrindo</b><br/>volta numa data<br/>30 · 60 · 90 dias"]
+    V --> AG["<b>Reunião / medição</b><br/>agendada"]
+    V --> O["<b>Orçamento enviado</b>"]
+    AG --> O
+    O --> G([Ganho])
+    O --> P([Perdido<br/>com o motivo])
+    O -->|não respondeu<br/>aos lembretes| E["<b>Esfriou</b>"]
+    E --> D{vendedor<br/>decide}
+    D -->|encerrar| P
+    D -->|voltar numa data| N
+    N -->|a data chegou:<br/>Retomar hoje| V
+    N -->|cliente voltou<br/>a escrever| T
+```
+
+## 🌊 Cascata de acompanhamento: nenhum lead esquecido
+
+O acompanhamento funciona em níveis. O que um nível não resolve, o seguinte pega, até chegar a uma pessoa da equipe.
+
+```mermaid
+flowchart TD
+    N1["<b>1. Triagem pela IA</b><br/>resposta imediata, dados do pedido e nota de qualificação"]
+    N2["<b>2. Copiloto de objeções</b><br/>detecta a objeção (preço, decisão em conjunto, concorrente)<br/>e sugere respostas para o vendedor revisar"]
+    N3["<b>3. Retomada e follow-up</b><br/>sumiu antes do orçamento: 4h · 24h · 3 dias<br/>depois do orçamento: 24h · 48h · 72h"]
+    N4["<b>4. Reativação</b><br/>Esfriou · Paradas (7+ dias sem mensagem)<br/>Nutrindo com data de volta"]
+    N5["<b>5. Fila Aguardando</b><br/>quem espera resposta de uma pessoa,<br/>por temperatura (quente · morno · frio) e tempo de espera"]
+    N1 -->|lead quer comprar| N2
+    N1 -->|parou de responder| N3
+    N2 -->|orçamento enviado| N3
+    N3 -->|lembretes sem resposta| N4
+    N3 -->|cliente respondeu ou<br/>pediu atendente| N5
+    N4 -->|um clique do vendedor| N5
+```
+
+**Regras que valem em todos os níveis**
+- **Horário comercial:** o envio automático só acontece no horário de cada cliente; o que vence à noite sai uma vez só, na abertura.
+- **Humano no controle:** quando alguém assume a conversa, os lembretes param; em Vendas a IA só escreve rascunhos e o vendedor aprova.
+- **O cliente manda:** se ele responde, a régua para; se pede para não receber mais mensagens, nunca mais entra em régua.
+- **Nada some:** a mensagem só é gravada depois que o WhatsApp confirma o envio.
+
+---
+
 ## 📸 Demonstração
 
 > As telas usam **dados de demonstração** (nomes, telefones e números fictícios).
 
 ### Tela Inicial
-<img width="2880" height="1800" alt="01-inicio" src="https://github.com/user-attachments/assets/dfdd75bb-dc98-4379-bda1-7a86e1fd6298" />
+<img width="2880" height="1800" alt="01-login" src="imagens/01-login.png" />
 
 ### Atendimento & Triagem
-<img width="2880" height="1800" alt="02-atendimento" src="https://github.com/user-attachments/assets/f4051b90-7aee-4fdb-9bc3-4378f9463bfb" />
+<img width="2880" height="1800" alt="02-atendimento" src="imagens/02-atendimento.png" />
 
 ### Vendas
-<img width="2880" height="1800" alt="03-vendas" src="https://github.com/user-attachments/assets/5f0d5ff0-84e5-4092-85b9-7136d72a9338" />
+<img width="2880" height="1800" alt="03-vendas" src="imagens/03-vendas.png" />
 
 ### Prospecção
-<img width="2880" height="1800" alt="04-prospeccao" src="https://github.com/user-attachments/assets/d275f171-35cf-49be-a6af-6024e4287083" />
+<img width="2880" height="1800" alt="04-prospeccao" src="imagens/04-prospeccao.png" />
 
 ### Dashboard
-<img width="2880" height="1800" alt="05-dashboard" src="https://github.com/user-attachments/assets/cd887e33-a37f-449a-ae40-312487b843c3" />
+<img width="2880" height="1800" alt="05-dashboard" src="imagens/05-dashboard.png" />
 
 ### Painel no tema claro
-<img width="2880" height="1800" alt="07-atendimento-claro" src="https://github.com/user-attachments/assets/30f5c376-ee05-43f9-8cb9-acd04ea44957" />
-<img width="2880" height="1800" alt="06-dashboard-claro" src="https://github.com/user-attachments/assets/c80d7554-57eb-40e7-9eb8-a5c71ff85477" />
+<img width="2880" height="1800" alt="07-atendimento-claro" src="imagens/07-atendimento-claro.png" />
+<img width="2880" height="1800" alt="06-vendas-claro" src="imagens/06-vendas-claro.png" />
 
 ---
 
